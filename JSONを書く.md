@@ -1,7 +1,7 @@
 JSONには次の項目を書きます。
 JSON自体はマイクラのRaw JSONではなく普通のJSON形式なので詳しい仕様はお調べください。
 VScodeでもJSONの整形はできるので、`Shift + Alt + F` できれいになります。たぶん。
-
+  
 ```json
 {
     "name_color": "#ede353",
@@ -33,34 +33,38 @@ VScodeでもJSONの整形はできるので、`Shift + Alt + F` できれいに�
     "biome": "taiga"
 }
 ```
-
-
+  
 ## 必須項目
 JSONなのでtexts以外は順番どうでもいいです。
+  
 ### ID
 **他NPCとかぶらない**半角英数にしてください。
 ストレージの名称やコマンドに直接関係するためです。
-
+  
 ### name
 NPCの表示名です。日本語でも被っても構いません。
 
 ### name_color
 名前を囲む括弧の色です。
-`#`始まりの16進数表記で記述してください。
-
+`#`始まりの16進数表記で記述してください。  
+![image](https://user-images.githubusercontent.com/85728971/155830078-d807d10a-3277-45b5-b5ab-4778ef8096e8.png)
+  
 ### text_color
 tellrawコマンドでの会話文の色です。
 `#`始まりの16進数表記で記述してください。
-
+![image](https://user-images.githubusercontent.com/85728971/155830107-79c9b647-316c-4ba2-8129-0a6d04979f82.png)
+  
 ### profession
 NPCの服装を biome と合わせて指定します。
 半角英数で記述してください。
-実際に取引を行うことはできません。
-
+実際に取引を行うことはできません。  
+参考: https://minecraft.fandom.com/wiki/Villager#Professions  
+  
 ### biome
 NPCの服装を biome と合わせて指定します。
-半角英数で記述してください。
-
+半角英数で記述してください。  
+参考: https://minecraft.fandom.com/wiki/Villager#Professions
+  
 ### texts
 会話シーンごとに記述します。  
 時系列は上から順に書いた方がいいです。  
@@ -71,11 +75,11 @@ NPCの服装を biome と合わせて指定します。
  
 ## 追加項目
 必須ではありませんが状況によっては必要な項目です。
-
+  
 ### ifs
 条件分岐に利用するコマンドの場所を指定します。
 パスはプログラムを実行したフォルダを基準とします。
-
+  
 ### author
 ログブックの著者名に利用され、記述しなければログブックコマンドは生成されません。
 ログブックコマンドは現在不安定であり非推奨です。
