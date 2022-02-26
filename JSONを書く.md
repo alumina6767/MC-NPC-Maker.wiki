@@ -1,4 +1,3 @@
-# JSONを書く
 JSONには次の項目を書きます。
 JSON自体はマイクラのRaw JSONではなく普通のJSON形式なので詳しい仕様はお調べください。
 VScodeでもJSONの整形はできるので、`Shift + Alt + F` できれいになります。たぶん。
